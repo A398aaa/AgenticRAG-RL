@@ -1,0 +1,41 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.coverage*
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.local
+
+# Models, indexes, datasets, and generated artifacts
+models/
+checkpoints/
+outputs/
+results/
+wandb/
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.index
+*.pkl
+core/data/
+core/training/outputs/
+core/results/
+core/tmp/
+
+# Bundled upstream projects; install compatible upstream versions separately
+core/verl/
+core/LLaMA-Factory/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
